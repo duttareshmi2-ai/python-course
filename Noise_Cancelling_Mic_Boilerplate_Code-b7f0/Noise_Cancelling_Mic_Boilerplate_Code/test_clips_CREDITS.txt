@@ -1,0 +1,12 @@
+Test recordings for Noise-Cancelling Mic and Puppet Voice Studio (16,000 numbers a second, mono).
+Made by the Codingal curriculum team on Dec 5, 2026. No real person's voice is used and no audio was downloaded:
+the voices are synthetic (Kitten TTS micro 0.8, Apache-2.0) and every noise was generated in code.
+
+  rain.wav         voice "Bella": "My favourite planet is Saturn because of its beautiful rings."  + rain, as loud as the voice (0 dB)
+  hiss.wav         voice "Bella": the same sentence                                              + white hiss (5 dB)
+  chatter.wav      voice "Jasper": "Can you help me draw a happy robot on the screen?"            + four synthetic talkers chatting (0 dB)
+  puppet_line.wav  voice "Kiki": "Hello everyone, welcome to our puppet show about a clever little robot." + fan hum (5 dB)
+
+rain, hiss and chatter are unchanged clips from the Codingal L5 denoiser shoot-out test set (seed 2026); puppet_line was
+made with the same tools (seed 55). Kitten TTS uses the phonemizer and espeak-ng libraries (GPL-3.0), which are not
+included in these files.

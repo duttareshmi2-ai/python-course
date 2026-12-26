@@ -1,0 +1,5 @@
+numpy
+sherpa-onnx
+faster-whisper
+soundfile
+sounddevice

@@ -1,0 +1,30 @@
+NOISE-CANCELLING MIC (Codingal AI Expert, Module 6 Lesson 5) - your starter
+
+What is in this folder
+  noise_cancelling_mic.py    the program you finish today (TODO 1 to TODO 3)
+  rain.wav, hiss.wav         test recordings: one sentence with rain, and with hiss
+  chatter.wav                a test recording with other people talking in the background
+  puppet_line.wav            a test recording for the assignment (Puppet Voice Studio)
+  requirements.txt           the packages, for installing by hand if you want to
+  test_clips_CREDITS.txt     where the test recordings come from
+
+How to run it
+  1. Unzip the whole folder. Open a terminal inside it.
+  2. Run:  python noise_cancelling_mic.py --file rain.wav
+     The first run installs numpy, sherpa-onnx, faster-whisper, soundfile and sounddevice by itself, then downloads
+     two AI models from Codingal into a "models" folder next to the program (8.9 MB + 60.9 MB). Internet is needed
+     only this once. By hand the packages are:  python -m pip install -r requirements.txt
+  3. Press Enter to hear the recording before and after the AI cleaned it.
+  4. Add --test to only print the result (no sound, no questions). Try hiss.wav and chatter.wav too.
+  5. With a microphone: python noise_cancelling_mic.py   then read the sentence it shows while rain sounds play.
+     Allow Python to use the microphone if your computer asks.
+  6. Stop: press Ctrl+C. Errors appear in the terminal.
+
+Activity steps
+  Step 1  Meet the program (3 min): run with --file rain.wav --test, then without --test to listen. How many dB is
+          the noise turned down, what is LIMIT_DB, and which two models are downloaded?
+  Step 2  TODO 1 (3 min): clean the sound with DPDFNet2 (check: 12.0 dB on rain.wav).
+  Step 3  TODO 2 (4 min): let Whisper write down both recordings (check: real sentences).
+  Step 4  TODO 3 (4 min): score both with the word error rate (check: 90% before, 0% after).
+  Step 5  Two honest limits (4 min): LIMIT_DB = 0.0 on hiss.wav and rain.wav, then back to 12.0; chatter.wav;
+          a microphone test. Screenshot your best result and keep before.wav and after.wav.
